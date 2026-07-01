@@ -1,0 +1,6 @@
+# Mods manifest - one jar per line, # comments
+# Format: <download_url>|<jar_filename>
+# This file is consumed by setup.sh to download mods at install time.
+
+# Create mod by simibubi
+https://edge.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar|create-1.21.1-6.0.10.jar
